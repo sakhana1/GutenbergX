@@ -1,46 +1,39 @@
-**GutenbergX**
+# GutenbergX Frontend V2
 
-GutenbergX is a concept UI product that transforms free classic books from Project Gutenberg into a modern, cinematic reading experience because, that contains legacy. The Main goal of this project is to make reading classic literature more engaging, interactive, and visually appealing.
+A redesigned, responsive React + Vite digital library frontend using black, white and light-green colors.
 
-**Features**
+## Main navigation
+- Home, Discover, Categories, Kids, Community, About
+- Search shortcut, light/dark theme, wishlist, cart
+- Account dropdown: Sign in, Create account, Reader dashboard, Library, Profile settings, Admin preview
+- Responsive mobile navigation and animated dropdowns
 
-Clean and modern UI design for classic books.
+## Pages
+Home, Explore Books, Categories, Book Details, Animated Reader, Cart, Checkout, Login, Register, Forgot Password, Reader Dashboard, Profile, Settings, Library, Wishlist, Reading History, Orders, Admin Dashboard Preview, Kids, Community, About, Contact, Privacy, Terms, Not Found.
 
-Easy navigation through chapters.
+## Interactions
+- React Router navigation with Framer Motion page transitions
+- Hover animations and responsive menu
+- Cart quantity updates and LocalStorage persistence
+- Wishlist persistence and toast notifications
+- Animated add-to-cart confirmation
+- Reader chapter page-flip transition, chapter navigation, font controls and night mode
+- Search, category filters and sorting
+- Demo login/register, checkout, contact and preference forms
 
-Responsive layout for desktop and mobile.
+## Run locally
+Node.js 20+ recommended:
+```bash
+npm install
+npm run dev
+```
+Open the Vite local URL, usually http://localhost:5173.
 
-Focus on readability and user experience.
+Production:
+```bash
+npm run build
+npm run preview
+```
 
-**My Contribution**
-
-I worked on designing and developing the frontend of the website, ensuring:
-
-Proper layout and typography.
-
-Smooth navigation between pages.
-
-Visual aesthetics that enhance reading.
-
-**Tech Stack**
-
-HTML, CSS, JavaScript
-
-**Inspired By**
-
-This project is inspired by Project Gutenberg
-
-and aims to reimagine classic literature in a modern, cinematic reading experience.
-
-Responsive design principles
-
-Google Fonts for typography
-
-
-**Author**
-
-**Name :** Sakhana J
-
-**Project :** GutenbergX
-
-**Hackathon :** TechPulse by ERON
+## Important
+This is a frontend prototype. Authentication, payments, orders, admin actions and user account data are demo-only. Connect Django REST Framework and PostgreSQL for production persistence and security. Book covers load from Open Library Covers and need an internet connection.

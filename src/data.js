@@ -1,0 +1,11 @@
+export const books=[
+{id:1,title:"Atomic Habits",author:"James Clear",category:"Self-help",price:399,rating:4.8,cover:"https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",tag:"Bestseller",description:"An easy and proven way to build good habits and break bad ones."},
+{id:2,title:"The Alchemist",author:"Paulo Coelho",category:"Fiction",price:299,rating:4.7,cover:"https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg",tag:"Reader favourite",description:"A journey about listening to your heart and following your dreams."},
+{id:3,title:"Deep Work",author:"Cal Newport",category:"Productivity",price:349,rating:4.7,cover:"https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg",tag:"Popular",description:"Rules for focused success in a distracted world."},
+{id:4,title:"Clean Code",author:"Robert C. Martin",category:"Technology",price:549,rating:4.6,cover:"https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg",tag:"For developers",description:"A handbook of agile software craftsmanship."},
+{id:5,title:"Ikigai",author:"Héctor García",category:"Self-help",price:279,rating:4.5,cover:"https://covers.openlibrary.org/b/isbn/9780143130727-L.jpg",tag:"Bestseller",description:"The Japanese secret to a long and happy life."},
+{id:6,title:"Sapiens",author:"Yuval Noah Harari",category:"History",price:499,rating:4.8,cover:"https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg",tag:"Editor's pick",description:"A brief history of humankind."},
+{id:7,title:"The Pragmatic Programmer",author:"Andrew Hunt",category:"Technology",price:599,rating:4.9,cover:"https://covers.openlibrary.org/b/isbn/9780201616224-L.jpg",tag:"Essential",description:"Your journey to mastery in software development."},
+{id:8,title:"Pride and Prejudice",author:"Jane Austen",category:"Fiction",price:199,rating:4.6,cover:"https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg",tag:"Classic",description:"A timeless story of manners, family and love."}
+];
+export const categories=[["Fiction","BookOpen"],["Self-help","Sprout"],["Technology","Laptop"],["Academic","GraduationCap"],["History","Landmark"],["Productivity","Target"]];
